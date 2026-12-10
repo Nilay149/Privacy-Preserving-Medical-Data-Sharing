@@ -1,0 +1,169 @@
+{
+    "role": "Doctor",
+    "specialty": "Infectious Disease",
+    "license_status": "Active",
+    "hospital": "Hospital-A",
+    "access_level": [
+        "Synthetic-access_level-01",
+        "Synthetic-access_level-02"
+    ],
+    "affiliation": [
+        "Synthetic-affiliation-01",
+        "Synthetic-affiliation-02"
+    ],
+    "authentication_assurance_level": [
+        "Synthetic-authentication_assurance_level-01",
+        "Synthetic-authentication_assurance_level-02"
+    ],
+    "background_check_status": [
+        "Synthetic-background_check_status-01",
+        "Synthetic-background_check_status-02"
+    ],
+    "board": [
+        "Synthetic-board-01",
+        "Synthetic-board-02"
+    ],
+    "break_glass_authorized": [
+        "Synthetic-break_glass_authorized-01",
+        "Synthetic-break_glass_authorized-02"
+    ],
+    "care_team": [
+        "Synthetic-care_team-01",
+        "Synthetic-care_team-02"
+    ],
+    "clearance": [
+        "Synthetic-clearance-01",
+        "Synthetic-clearance-02"
+    ],
+    "clinic": [
+        "Synthetic-clinic-01",
+        "Synthetic-clinic-02"
+    ],
+    "consent_scope": [
+        "Synthetic-consent_scope-01",
+        "Synthetic-consent_scope-02"
+    ],
+    "consent_status": [
+        "Synthetic-consent_status-01",
+        "Synthetic-consent_status-02"
+    ],
+    "credential_expiration_status": [
+        "Synthetic-credential_expiration_status-01",
+        "Synthetic-credential_expiration_status-02"
+    ],
+    "credential_status": [
+        "Synthetic-credential_status-01",
+        "Synthetic-credential_status-02"
+    ],
+    "credential_type": [
+        "Synthetic-credential_type-01",
+        "Synthetic-credential_type-02"
+    ],
+    "data_sensitivity_clearance": [
+        "Synthetic-data_sensitivity_clearance-01",
+        "Synthetic-data_sensitivity_clearance-02"
+    ],
+    "dea_status": [
+        "Synthetic-dea_status-01",
+        "Synthetic-dea_status-02"
+    ],
+    "department": [
+        "Synthetic-department-01",
+        "Synthetic-department-02"
+    ],
+    "device_trust": [
+        "Synthetic-device_trust-01",
+        "Synthetic-device_trust-02"
+    ],
+    "emergency_access": [
+        "Synthetic-emergency_access-01",
+        "Synthetic-emergency_access-02"
+    ],
+    "employment_status": [
+        "Synthetic-employment_status-01",
+        "Synthetic-employment_status-02"
+    ],
+    "employment_type": [
+        "Synthetic-employment_type-01",
+        "Synthetic-employment_type-02"
+    ],
+    "facility": [
+        "Synthetic-facility-01",
+        "Synthetic-facility-02"
+    ],
+    "hipaa_training_status": [
+        "Synthetic-hipaa_training_status-01",
+        "Synthetic-hipaa_training_status-02"
+    ],
+    "hospital_privileges": [
+        "Synthetic-hospital_privileges-01",
+        "Synthetic-hospital_privileges-02"
+    ],
+    "identity_assurance_level": [
+        "Synthetic-identity_assurance_level-01",
+        "Synthetic-identity_assurance_level-02"
+    ],
+    "issuer": [
+        "Synthetic-issuer-01"
+    ],
+    "issuer_name": [
+        "Synthetic-issuer_name-01"
+    ],
+    "job_title": [
+        "Synthetic-job_title-01"
+    ],
+    "license_type": [
+        "Synthetic-license_type-01"
+    ],
+    "location_scope": [
+        "Synthetic-location_scope-01"
+    ],
+    "medical_board": [
+        "Synthetic-medical_board-01"
+    ],
+    "mfa_status": [
+        "Synthetic-mfa_status-01"
+    ],
+    "minimum_necessary_scope": [
+        "Synthetic-minimum_necessary_scope-01"
+    ],
+    "network_zone": [
+        "Synthetic-network_zone-01"
+    ],
+    "npi_status": [
+        "Synthetic-npi_status-01"
+    ],
+    "organization": [
+        "Synthetic-organization-01"
+    ],
+    "patient_relationship": [
+        "Synthetic-patient_relationship-01"
+    ],
+    "position": [
+        "Synthetic-position-01"
+    ],
+    "privilege_scope": [
+        "Synthetic-privilege_scope-01"
+    ],
+    "purpose_of_use": [
+        "Synthetic-purpose_of_use-01"
+    ],
+    "record_scope": [
+        "Synthetic-record_scope-01"
+    ],
+    "revocation_status": [
+        "Synthetic-revocation_status-01"
+    ],
+    "sanctions_check_status": [
+        "Synthetic-sanctions_check_status-01"
+    ],
+    "security_training_status": [
+        "Synthetic-security_training_status-01"
+    ],
+    "shift_status": [
+        "Synthetic-shift_status-01"
+    ],
+    "training_status": [
+        "Synthetic-training_status-01"
+    ]
+}

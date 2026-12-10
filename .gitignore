@@ -1,0 +1,76 @@
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Sensitive cryptographic material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.jks
+secrets/
+Secrets/
+Keys/
+KeyShares/
+WrappedKeys/
+NodeKeyStore/
+
+# Healthcare data and generated runtime files
+Data/
+Credentials/
+PKI/
+PKI_backup*/
+Logs/
+*.log
+
+# AWS credentials
+.aws/
+credentials
+credentials.json
+
+# Hyperledger Fabric identity material
+wallet/
+wallets/
+msp/
+keystore/
+crypto-config/
+*.block
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*_backup.py
+
+# Development tools
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Unapproved research documents
+*.pdf
+*.pptx
+
+# Test coverage
+.coverage
+htmlcov/
